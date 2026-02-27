@@ -10,6 +10,8 @@
   },
   "dependencies": {
     "@anthropic-ai/claude-agent-sdk": "^0.2.34",
+    "@coinbase/agentkit": "^0.2.0",
+    "@coinbase/agentkit-model-context-protocol": "^0.2.0",
     "@modelcontextprotocol/sdk": "^1.12.1",
     "cron-parser": "^5.0.0",
     "zod": "^4.0.0"
